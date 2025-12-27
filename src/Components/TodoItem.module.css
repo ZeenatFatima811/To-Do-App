@@ -1,0 +1,27 @@
+.item{
+    width: 500px;
+    color: white;
+    font-size: 20px;
+    margin: 0 auto;
+}
+
+.itemName{
+    font-weight: bold;
+}
+
+.line{
+    border: 1px solid #A998EE;
+}
+
+.deleteButton{
+    float: right;
+    border: none;
+    background-color: #A998EE;
+    padding: 6px 10px;
+    color: #3E004A;
+    cursor: pointer;
+}
+
+.completed{
+    text-decoration: line-through;
+}

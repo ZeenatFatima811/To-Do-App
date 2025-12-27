@@ -1,0 +1,12 @@
+.header{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 7vw;
+    background-color:#A998EE;
+    color: #3E004A;
+    font-size: 35px;
+    font-weight: bold;
+    margin-bottom: 4rem;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.8);
+}

@@ -1,0 +1,18 @@
+.footer{
+    position: fixed;
+    bottom: 0;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 5vw;
+    width: 100%;
+    background-color:#A998EE ;
+    color: #3E004A;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.item{
+    margin-right: 50px;
+}
